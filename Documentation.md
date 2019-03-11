@@ -5,3 +5,5 @@ Gracias por escoger el Gameboy Plus® como tu sistema de videojuegos. En este ma
 ### Información básica
 > Antes de utilizar este producto, lee este manual para conocer información importante en materia de seguridad y salud
 
+> Desecha este producto con las disposiciones locales y nacionales (en caso de haberlas), incluyendo aquellas que regulan la recuperación y el reciclaje de equipos eléctricos y electrónicos desechados (EEED)
+
