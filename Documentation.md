@@ -7,3 +7,11 @@ Gracias por escoger el Gameboy Plus® como tu sistema de videojuegos. En este ma
 
 > Desecha este producto con las disposiciones locales y nacionales (en caso de haberlas), incluyendo aquellas que regulan la recuperación y el reciclaje de equipos eléctricos y electrónicos desechados (EEED)
 
+### Conexión del dispositivo a la corriente eléctrica
+### Carga de juegos con SD card
+### Jugar
+### Almacenamiento
+### Solución de problemas
+### Servicio de soporte al cliente
+
+## Especificaciones Técnicas
