@@ -1,14 +1,22 @@
 # Gameboy Plus - Documentación
+* Manual de usuario
+* Especificaciones técnicas
 ## Manual de usuario
 Gracias por escoger el Gameboy Plus® como tu sistema de videojuegos. En este manual encontraras las operaciones básicas del sistema y consejos útiles para empezar con tu nuevo Gameboy Plus®
-
+1. Información básica
+2. Conexión del dispositivo a la corriente eléctrica
+3. Carga de juegos con SD Card
+4. Jugar
+5. Almacenamiento
+6. Solución de problemas
+7. Servicio de soporte al cliente
 ### Información básica
 > Antes de utilizar este producto, lee este manual para conocer información importante en materia de seguridad y salud
 
 > Desecha este producto con las disposiciones locales y nacionales (en caso de haberlas), incluyendo aquellas que regulan la recuperación y el reciclaje de equipos eléctricos y electrónicos desechados (EEED)
 
 ### Conexión del dispositivo a la corriente eléctrica
-### Carga de juegos con SD card
+### Carga de juegos con SD Card
 ### Jugar
 ### Almacenamiento
 ### Solución de problemas
