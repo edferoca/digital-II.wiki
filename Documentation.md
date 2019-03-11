@@ -2,7 +2,7 @@
 * [Manual de usuario](https://github.com/edferoca/digital-II/wiki/Documentation#Manual-de-usuario)
 * [Especificaciones técnicas](https://github.com/edferoca/digital-II/wiki/Documentation#especificaciones-t%C3%A9cnicas)
 ## Manual de usuario
-1. [Información básica](https://github.com/edferoca/digital-II/wiki/Documentation#informaci%C3%B3n-b%C3%A1sica)
+1. [Información básica](https://github.com/edferoca/digital-II/wiki/Documentation#1.-informaci%C3%B3n-b%C3%A1sica)
 2. [Recomendaciones de uso](https://github.com/edferoca/digital-II/wiki/Documentation#recomendaciones-de-uso)
 3. [Conexión del dispositivo a la corriente eléctrica](https://github.com/edferoca/digital-II/wiki/Documentation#conexi%C3%B3n-del-dispositivo-a-la-corriente-el%C3%A9ctrica)
 4. [Carga de juegos con SD Card](https://github.com/edferoca/digital-II/wiki/Documentation#carga-de-juegos-con-sd-card)
