@@ -1,5 +1,5 @@
 # Gameboy Plus - Documentación
-* Manual de usuario
+* [Manual de usuario](https://github.com/edferoca/digital-II/wiki/Documentation#Manual-de-usuario)
 * [Especificaciones técnicas](https://github.com/edferoca/digital-II/wiki/Documentation#especificaciones-t%C3%A9cnicas)
 ## Manual de usuario
 Gracias por escoger el Gameboy Plus® como tu sistema de videojuegos. En este manual encontraras las operaciones básicas del sistema y consejos útiles para empezar con tu nuevo Gameboy Plus®
