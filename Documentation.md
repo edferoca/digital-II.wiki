@@ -18,6 +18,7 @@ Desecha este producto con las disposiciones locales y nacionales (en caso de hab
 **Recomendaciónes de seguridad y salud**
 
 **PRECAUCIONES CONTRA LA EPILEPSIA**
+
 Ciertas personas (aproximadamente una de cada 4.000) pueden sufrir ataques o desmayos al recibir destellos o patrones de liz como los que se producen al ver la televisión o jugar a videojuegos, incluso aunque no hayan sufrido nunca un ataque.
 Quien haya padecido alguna vez un ataque, pérdida de consciencia o cualquier otro síntoma relacionado con la epilepsia debería consultar a su médico antes de jugar a un videojuego.
 Se recomienda a los padres que vigilen a sus hijos mientras juegan con videojuegos. Deja de jugar y consulta a un médico si tú o tu hijo experimentan alguno de estos síntomas: **convulsiones, espasmos oculares o musculares, pérdida de consciencia, alteración de la visión, movimientos involuntarios y desorientación.**
@@ -28,7 +29,9 @@ Recomendaciones para reducir la probabilidad de sufrir un ataque mientras juegas
 3. No juegues si estás cansado o tienes sueño.
 4. Juega siempre en lugares bien iluminados.
 5. Descansa de 10 a 15 minutos por cada hora de juego.
-###PRECAUCIONES CONTRA LAS LESIONES CAUSADAS POR MOVIMIENTOS REPETITIVOS Y LA FATIGA VISUAL
+
+**PRECAUCIONES CONTRA LAS LESIONES CAUSADAS POR MOVIMIENTOS REPETITIVOS Y LA FATIGA VISUAL**
+
 Tras varias horas de juego, podrías empezar a sentir dolor en los músculos, en las articulaciones o en la piel, o bien notar los ojos cansados. Para evitar problemas como tendinitis, síndrome del túnel carpiano, irritación cutánea o fatiga visual, sigue estas instrucciones:
 * Evita jugar en exceso. Se recomienda a los padres que controlen el tiempo que sus hijos pasan jugando.
 * Descansa de 10 a 15 minutos por cada hora de juego, aunque creas que no lo necesitas.
