@@ -2,7 +2,7 @@
 * [Manual de usuario](https://github.com/edferoca/digital-II/wiki/Documentation#Manual-de-usuario)
 * [Especificaciones técnicas](https://github.com/edferoca/digital-II/wiki/Documentation#especificaciones-t%C3%A9cnicas)
 ## Manual de usuario
-1.
+1. [Recomendaciónes de seguridad y salud](https://github.com/edferoca/digital-II/wiki/Documentation#1-recomendaci%C3%B3nes-de-seguridad-y-salud)
 2. [Información básica](https://github.com/edferoca/digital-II/wiki/Documentation#2-informaci%C3%B3n-b%C3%A1sica)
 3. [Recomendaciones de uso](https://github.com/edferoca/digital-II/wiki/Documentation#3-recomendaciones-de-uso)
 4. [Conexión del dispositivo a la corriente eléctrica](https://github.com/edferoca/digital-II/wiki/Documentation#4-conexi%C3%B3n-del-dispositivo-a-la-corriente-el%C3%A9ctrica)
