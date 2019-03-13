@@ -12,7 +12,30 @@
 8. [Servicio de soporte al cliente](https://github.com/edferoca/digital-II/wiki/Documentation#8-servicio-de-soporte-al-cliente)
 > Antes de utilizar este producto, lee este manual para conocer información importante en materia de seguridad y salud
 
-> Desecha este producto con las disposiciones locales y nacionales (en caso de haberlas), incluyendo aquellas que regulan la recuperación y el reciclaje de equipos eléctricos y electrónicos desechados (EEED)
+> Desecha este producto con las disposiciones locales y nacionales (en caso de haberlas), incluyendo aquellas que regulan la recuperación y el reciclaje de equipos eléctricos y electrónicos desechados (EEED).
+##Recomendaciónes de seguridad y salud
+###PRECAUCIONES CONTRA LA EPILEPSIA
+> Ciertas personas (aproximadamente una de cada 4.000) pueden sufrir ataques o desmayos al recibir destellos o patrones de liz como los que se producen al ver la televisión o jugar a videojuegos, incluso aunque no hayan sufrido nunca un ataque.
+> Quien haya padecido alguna vez un ataque, pérdida de consciencia o cualquier otro síntoma relacionado con la epilepsia debería consultar a su médico antes de jugar a un videojuego.
+> Se recomienda a los padres que vigilen a sus hijos mientras juegan con videojuegos. Deja de jugar y consulta a un médico si tú o tu hijo experimentan alguno de estos síntomas: **convulsiones, espasmos oculares o musculares, pérdida de consciencia, alteración de la visión, movimientos involuntarios y desorientación.**
+
+Recomendaciones para reducir la probabilidad de sufrir un ataque mientras juegas con videojuegos:
+1. Si utilizas un televisor, colócate lo más lejos posible de la pantalla.
+2. Utiliza el televisor más pequeño que tengas.
+3. No juegues si estás cansado o tienes sueño.
+4. Juega siempre en lugares bien iluminados.
+5. Descansa de 10 a 15 minutos por cada hora de juego.
+###PRECAUCIONES CONTRA LAS LESIONES CAUSADAS POR MOVIMIENTOS REPETITIVOS Y LA FATIGA VISUAL
+Tras varias horas de juego, podrías empezar a sentir dolor en los músculos, en las articulaciones o en la piel, o bien notar los ojos cansados. Para evitar problemas como tendinitis, síndrome del túnel carpiano, irritación cutánea o fatiga visual, sigue estas instrucciones:
+* Evita jugar en exceso. Se recomienda a los padres que controlen el tiempo que sus hijos pasan jugando.
+* Descansa de 10 a 15 minutos por cada hora de juego, aunque creas que no lo necesitas.
+* Si sientes cansancio o dolor en manos, muñecas, brazos u ojos mientras juegas, deja de jugar y descansa varias horas antes de retomar el juego.
+* Si sigues sintiendo dolor en manos, muñecas, brazos u ojos mientras juegas o una vez hayas acabado, deja de jugar y consulta a tu médico.
+### PRECAUCIONES CONTRA LAS FUGAS EN LA BATERÍA
+El Gameboy Plus® contiene una batería recargable de ión-litio. Tanto la fuga de los componentes como los productos resultantes de la combustión de la batería pueden causar lesiones, así como daños en el dispositivo. Si se produce alguna fuga en la batería, evita cualquier contacto con la piel.
+No obstante, si este tuviera lugar, lava inmediatamente la parte afectada con agua y jabón. Si algún líquido procedente de la batería entra en contacto con los ojos, lávalos inmediatamente con agua abundante y acude a un médico.
+
+ 
 ### 1. Información básica
 Gracias por escoger el Gameboy Plus® como tu sistema de videojuegos. En este manual encontraras las operaciones básicas del sistema y consejos útiles para empezar con tu nuevo Gameboy Plus®
 * Gameboy Plus® te permite jugar a juegos ROM's a través de SD Card.
