@@ -53,13 +53,14 @@ No obstante, si este tuviera lugar, lava inmediatamente la parte afectada con ag
 *Para recargar la batería del Gameboy Plus®, utiliza únicamente el bloque de alimentación de Gameboy Plus® incluido con el mismo.
 *La batería recargable del Gameboy Plus® solo debe usarse con el Gameboy Plus®.
 * Antes de tirar el Gameboy Plus®, es necesario extraer la batería.
-* No sumerjas la batería ni permitas que entre en contacto con ningún tipo de líquido
+* No sumerjas la batería ni permitas que entre en contacto con ningún tipo de líquido.
+*Una manipulación incorrecta de la batería de ión-litio (por ejemplo, durante su sustitución) puede provocar la combustión o explosión de la misma. La batería no debe ser deformada, aplastada, perforada ni expuesta a temperaturas superiores a 60°C. Asimismo, ningún objeto metálico debe entrar en contacto con los terminales de.
  
 ### 1. Información básica
 Gracias por escoger el Gameboy Plus® como tu sistema de videojuegos. En este manual encontraras las operaciones básicas del sistema y consejos útiles para empezar con tu nuevo Gameboy Plus®
 * Gameboy Plus® te permite jugar a juegos ROM's a través de SD Card.
 
-Acá irá una imágen del dispositivo y de los elementos incluidos en la caja (adaptadores, cables, baterías, etc)
+>Acá irá una imágen del dispositivo, descripción de partes y de los elementos incluidos en la caja (adaptadores, cables, baterías, etc)
 ### 2. Recomendaciones de uso
 ### 3. Conexión del dispositivo a la corriente eléctrica
 
