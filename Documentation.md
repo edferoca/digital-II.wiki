@@ -37,10 +37,23 @@ Tras varias horas de juego, podrías empezar a sentir dolor en los músculos, en
 * Descansa de 10 a 15 minutos por cada hora de juego, aunque creas que no lo necesitas.
 * Si sientes cansancio o dolor en manos, muñecas, brazos u ojos mientras juegas, deja de jugar y descansa varias horas antes de retomar el juego.
 * Si sigues sintiendo dolor en manos, muñecas, brazos u ojos mientras juegas o una vez hayas acabado, deja de jugar y consulta a tu médico.
-### PRECAUCIONES CONTRA LAS FUGAS EN LA BATERÍA
+**PRECAUCIONES CONTRA LAS FUGAS EN LA BATERÍA**
 El Gameboy Plus® contiene una batería recargable de ión-litio. Tanto la fuga de los componentes como los productos resultantes de la combustión de la batería pueden causar lesiones, así como daños en el dispositivo. Si se produce alguna fuga en la batería, evita cualquier contacto con la piel.
 No obstante, si este tuviera lugar, lava inmediatamente la parte afectada con agua y jabón. Si algún líquido procedente de la batería entra en contacto con los ojos, lávalos inmediatamente con agua abundante y acude a un médico.
 
+**Recomendaciones pare evitar la combustión, explosión o cualquier tipo de fuga en la batería:**
+*No expongas la batería a golpes ni vibraciones excesivas.
+*No desmontes ni trates de reparar o deformar de ningún modo la batería.
+*La batería de ión-litio no debe sufrir ningún cortocircuito. no toques los contactos con materiales extraños u objetos metálicos.
+*No expongas la batería a altas temperaturas ni la arrojes al fuego.
+*No trates de quitar o dañar de alguna otra manera la etiqueta de la batería.
+*No utilices una batería cuya carcasa protectora esté rota o estropeada.
+*No insertes ni extraigas la batería mientras la consola esté encendida
+*La batería recargable debe recargarse siempre bajo la supervisión de un adulto.
+*Para recargar la batería del Gameboy Plus®, utiliza únicamente el bloque de alimentación de Gameboy Plus® incluido con el mismo.
+*La batería recargable del Gameboy Plus® solo debe usarse con el Gameboy Plus®.
+* Antes de tirar el Gameboy Plus®, es necesario extraer la batería.
+* No sumerjas la batería ni permitas que entre en contacto con ningún tipo de líquido
  
 ### 1. Información básica
 Gracias por escoger el Gameboy Plus® como tu sistema de videojuegos. En este manual encontraras las operaciones básicas del sistema y consejos útiles para empezar con tu nuevo Gameboy Plus®
