@@ -10,13 +10,14 @@
 6. [Almacenamiento](https://github.com/edferoca/digital-II/wiki/Documentation#6-Almacenamiento)
 7. [Solución de problemas](https://github.com/edferoca/digital-II/wiki/Documentation#7-soluci%C3%B3n-de-problemas)
 8. [Servicio de soporte al cliente](https://github.com/edferoca/digital-II/wiki/Documentation#8-servicio-de-soporte-al-cliente)
+
 Antes de utilizar este producto, lee este manual para conocer información importante en materia de seguridad y salud
 
 Desecha este producto con las disposiciones locales y nacionales (en caso de haberlas), incluyendo aquellas que regulan la recuperación y el reciclaje de equipos eléctricos y electrónicos desechados (EEED).
 
-##Recomendaciónes de seguridad y salud
+**Recomendaciónes de seguridad y salud**
 
-###PRECAUCIONES CONTRA LA EPILEPSIA
+**PRECAUCIONES CONTRA LA EPILEPSIA**
 Ciertas personas (aproximadamente una de cada 4.000) pueden sufrir ataques o desmayos al recibir destellos o patrones de liz como los que se producen al ver la televisión o jugar a videojuegos, incluso aunque no hayan sufrido nunca un ataque.
 Quien haya padecido alguna vez un ataque, pérdida de consciencia o cualquier otro síntoma relacionado con la epilepsia debería consultar a su médico antes de jugar a un videojuego.
 Se recomienda a los padres que vigilen a sus hijos mientras juegan con videojuegos. Deja de jugar y consulta a un médico si tú o tu hijo experimentan alguno de estos síntomas: **convulsiones, espasmos oculares o musculares, pérdida de consciencia, alteración de la visión, movimientos involuntarios y desorientación.**
