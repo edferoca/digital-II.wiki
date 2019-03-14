@@ -86,9 +86,14 @@ Antes de utilizar el Gameboy Plus® por primera vez, o si no lo has utilizado du
 *No utilices transformadores de viaje ni reguladores de luz, ya que podrían alterar el voltaje eléctrico.
  
 ### 5. Carga de juegos con SD Card
+>Aquí se describe la forma correcta de cargar juegos a la Gameboy Plus®
 ### 6. Jugar
+>Aquí se describe la utilidad de los botones y accesos del Gameboy Plus® para poder jugar
 ### 7. Almacenamiento
+>Se describe la capacidad del Gameboy Plus® y se aclara el tipo de memorias que podrán ser instaladas
 ### 8. Solución de problemas
+>Se listan los problemas frecuentes y sus posibles soluciones
 ### 9. Servicio de soporte al cliente
+>Se listan los contactos y canales de atención para dar soporte al cliente.
 
 ## Especificaciones Técnicas
