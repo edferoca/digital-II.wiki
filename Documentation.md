@@ -72,6 +72,18 @@ Antes de utilizar el Gameboy Plus® por primera vez, o si no lo has utilizado du
 > Imágen del conector 
 2. Inserta las clavijas de conexión del bloque de alimentación en una toma de corriente de 110 V CA. Asegúrate de que las clavijas están bien insertadas en el enchufe. El indicador de recarga emitirá una luz naranja hasta que la batería se haya cargado por completo. Puedes usar el Gameboy Plus® durante la carga de batería.
 3. Cuando acabe de recargarse la batería, el indicador de recarga se mostrará en verde. Retira el bloque de alimentación de la toma de corriente. A continuación, extrae el conector CC del conector de corriente del Gameboy Plus®.
+
+*El Gameboy Plus® debe utilizarse únicamente con el bloque de alimentación del Gameboy Plus®
+*El bloque de alimentación cumple con lo establecido en la Directiva "baja tensión" (2006/95/CE).
+*Revisa periódicamente el cable, los conectores y la caja principal del bloque de alimentación utilizado con el Gameboy Plus® para detectar a tiempo cualquier posible desperfecto.
+*Si el bloque de alimentación sufre cualquier desperfecto, deberá ser reparado antes de volver a utilizarlo.
+*El Gameboy Plus® no es apto para niños menores de tres años.
+*El bloque de alimentación no es un juguete.
+*Se desaconseja el uso del bloque de alimentación del Gameboy Plus® en exteriores.
+*Desconecta el Gameboy Plus® del bloque de alimentación antes de limpiarlo.
+*Recuerda que el bloque de alimentación y especialmente la batería deben mantenerse fuera del alcance de los niños.
+*No utilices el bloque de alimentación en lugares donde le pueda caer agua o cualquier otro líquido (zumo, aceite, orina de animal, etc.) ni en lugares excesivamente húmedos.
+*No utilices transformadores de viaje ni reguladores de luz, ya que podrían alterar el voltaje eléctrico.
  
 ### 5. Carga de juegos con SD Card
 ### 6. Jugar
