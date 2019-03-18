@@ -108,8 +108,6 @@ Cuenta con :
 
 * driver_arduino para microsd_card (si asi lo requiere). 
 
-como se observa en la imagen:
-
 El proyecto se encuentra separado en dos carpetas, **final_1** y **pruebas_periféricos**; en el primero 
 estará albergado la implementación final y completa del  proyecto. En **pruebas_periféricos** 
 se encontrara todas las carpetas con cada prueba en los diferentes periféricos; esto con el fin 
@@ -127,7 +125,7 @@ implementaciones de hardware que serán usados por el soc para construir los per
 
 ***
 
-## Especificaciones de Hardware
+### 2. Especificaciones de Hardware
 
 Como se dijo anterior mente  el SoC esta implementado en el archivo _ base.py_   
 
