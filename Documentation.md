@@ -102,27 +102,27 @@ Proyecto construido sobre una FPGA- Nexys 4ddr, utilizando la herramiente Litex/
 
 Cuenta con :
 
-+una pantalla lcd con tft_22_ili9225.
+*una pantalla lcd con tft_22_ili9225.
 
-+ocho pulsadores normalmente abiertos.
+*ocho pulsadores normalmente abiertos.
 
-+driver_arduino para microsd_card (si asi lo requiere). 
+*driver_arduino para microsd_card (si asi lo requiere). 
 
 como se observa en la imagen:
 
-El proyecto se encuentra separado en dos carpetas, final_1 y pruebas_periféricos; en el primero 
-estará albergado la implementación final y completa del  proyecto. En pruebas_periféricos  
-se encontrara todas las carpetas con cada prueba en lo diferente periférico ; esto con el fin 
+El proyecto se encuentra separado en dos carpetas, **final_1** y pruebas_periféricos; en el primero 
+estará albergado la implementación final y completa del  proyecto. En **pruebas_periféricos** 
+se encontrara todas las carpetas con cada prueba en los diferentes periféricos; esto con el fin 
 de que pueda ver el recorrido que se hizo para armar el proyecto en su totalidad.
 
-Ya dentro de final_1 usted encontrara la siguiente distribución:
+Ya dentro de **final_1** usted encontrara la siguiente distribución:
 
 ![final_1](https://user-images.githubusercontent.com/47976279/54495807-5858b600-48b5-11e9-98d4-0cfd5121cfa2.png)
 
 La carpeta **test** contiene el archivo _csr.csv_  el cual es una ayuda par aque usted entienda 
 el mapa de memoria. En la carpeta **firmware** esta escrito el main.c, y demás archivos necesarios 
 para nuestro software (explicación mas adelante). Luego se encuentran el archivo base.py donde se encuentra  
-implementado nuestro **SOC**; los demás archivos .py a excepción de load.py son algunas 
+implementado nuestro **SOC**(System on Chip); los demás archivos .py a excepción de load.py son algunas 
 implementaciones de hardware que serán usados por el soc para construir los periféricos pertinentes.
 
 ***
