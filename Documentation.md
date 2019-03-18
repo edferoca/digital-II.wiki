@@ -43,19 +43,19 @@ El Gameboy Plus® contiene una batería recargable de ión-litio. Tanto la fuga 
 No obstante, si este tuviera lugar, lava inmediatamente la parte afectada con agua y jabón. Si algún líquido procedente de la batería entra en contacto con los ojos, lávalos inmediatamente con agua abundante y acude a un médico.
 
 **Recomendaciones pare evitar la combustión, explosión o cualquier tipo de fuga en la batería:**
-*No expongas la batería a golpes ni vibraciones excesivas.
-*No desmontes ni trates de reparar o deformar de ningún modo la batería.
-*La batería de ión-litio no debe sufrir ningún cortocircuito. no toques los contactos con materiales extraños u objetos metálicos.
-*No expongas la batería a altas temperaturas ni la arrojes al fuego.
-*No trates de quitar o dañar de alguna otra manera la etiqueta de la batería.
-*No utilices una batería cuya carcasa protectora esté rota o estropeada.
-*No insertes ni extraigas la batería mientras la consola esté encendida
-*La batería recargable debe recargarse siempre bajo la supervisión de un adulto.
-*Para recargar la batería del Gameboy Plus®, utiliza únicamente el bloque de alimentación de Gameboy Plus® incluido con el mismo.
-*La batería recargable del Gameboy Plus® solo debe usarse con el Gameboy Plus®.
+* No expongas la batería a golpes ni vibraciones excesivas.
+* No desmontes ni trates de reparar o deformar de ningún modo la batería.
+* La batería de ión-litio no debe sufrir ningún cortocircuito. no toques los contactos con materiales extraños u objetos metálicos.
+* No expongas la batería a altas temperaturas ni la arrojes al fuego.
+* No trates de quitar o dañar de alguna otra manera la etiqueta de la batería.
+* No utilices una batería cuya carcasa protectora esté rota o estropeada.
+* No insertes ni extraigas la batería mientras la consola esté encendida
+* La batería recargable debe recargarse siempre bajo la supervisión de un adulto.
+* Para recargar la batería del Gameboy Plus®, utiliza únicamente el bloque de alimentación de Gameboy Plus® incluido con el mismo.
+* La batería recargable del Gameboy Plus® solo debe usarse con el Gameboy Plus®.
 * Antes de tirar el Gameboy Plus®, es necesario extraer la batería.
 * No sumerjas la batería ni permitas que entre en contacto con ningún tipo de líquido.
-*Una manipulación incorrecta de la batería de ión-litio (por ejemplo, durante su sustitución) puede provocar la combustión o explosión de la misma. La batería no debe ser deformada, aplastada, perforada ni expuesta a temperaturas superiores a 60°C. Asimismo, ningún objeto metálico debe entrar en contacto con los terminales de.
+* Una manipulación incorrecta de la batería de ión-litio (por ejemplo, durante su sustitución) puede provocar la combustión o explosión de la misma. La batería no debe ser deformada, aplastada, perforada ni expuesta a temperaturas superiores a 60°C. Asimismo, ningún objeto metálico debe entrar en contacto con los terminales de.
  
 ### 2. Información básica
 Gracias por escoger el Gameboy Plus® como tu sistema de videojuegos. En este manual encontraras las operaciones básicas del sistema y consejos útiles para empezar con tu nuevo Gameboy Plus®
@@ -73,17 +73,17 @@ Antes de utilizar el Gameboy Plus® por primera vez, o si no lo has utilizado du
 2. Inserta las clavijas de conexión del bloque de alimentación en una toma de corriente de 110 V CA. Asegúrate de que las clavijas están bien insertadas en el enchufe. El indicador de recarga emitirá una luz naranja hasta que la batería se haya cargado por completo. Puedes usar el Gameboy Plus® durante la carga de batería.
 3. Cuando acabe de recargarse la batería, el indicador de recarga se mostrará en verde. Retira el bloque de alimentación de la toma de corriente. A continuación, extrae el conector CC del conector de corriente del Gameboy Plus®.
 
-*El Gameboy Plus® debe utilizarse únicamente con el bloque de alimentación del Gameboy Plus®
-*El bloque de alimentación cumple con lo establecido en la Directiva "baja tensión" (2006/95/CE).
-*Revisa periódicamente el cable, los conectores y la caja principal del bloque de alimentación utilizado con el Gameboy Plus® para detectar a tiempo cualquier posible desperfecto.
-*Si el bloque de alimentación sufre cualquier desperfecto, deberá ser reparado antes de volver a utilizarlo.
-*El Gameboy Plus® no es apto para niños menores de tres años.
-*El bloque de alimentación no es un juguete.
-*Se desaconseja el uso del bloque de alimentación del Gameboy Plus® en exteriores.
-*Desconecta el Gameboy Plus® del bloque de alimentación antes de limpiarlo.
-*Recuerda que el bloque de alimentación y especialmente la batería deben mantenerse fuera del alcance de los niños.
-*No utilices el bloque de alimentación en lugares donde le pueda caer agua o cualquier otro líquido (zumo, aceite, orina de animal, etc.) ni en lugares excesivamente húmedos.
-*No utilices transformadores de viaje ni reguladores de luz, ya que podrían alterar el voltaje eléctrico.
+* El Gameboy Plus® debe utilizarse únicamente con el bloque de alimentación del Gameboy Plus®
+* El bloque de alimentación cumple con lo establecido en la Directiva "baja tensión" (2006/95/CE).
+* Revisa periódicamente el cable, los conectores y la caja principal del bloque de alimentación utilizado con el Gameboy Plus® para detectar a tiempo cualquier posible desperfecto.
+* Si el bloque de alimentación sufre cualquier desperfecto, deberá ser reparado antes de volver a utilizarlo.
+* El Gameboy Plus® no es apto para niños menores de tres años.
+* El bloque de alimentación no es un juguete.
+* Se desaconseja el uso del bloque de alimentación del Gameboy Plus® en exteriores.
+* Desconecta el Gameboy Plus® del bloque de alimentación antes de limpiarlo.
+* Recuerda que el bloque de alimentación y especialmente la batería deben mantenerse fuera del alcance de los niños.
+* No utilices el bloque de alimentación en lugares donde le pueda caer agua o cualquier otro líquido (zumo, aceite, orina de animal, etc.) ni en lugares excesivamente húmedos.
+* No utilices transformadores de viaje ni reguladores de luz, ya que podrían alterar el voltaje eléctrico.
  
 ### 5. Carga de juegos con SD Card
 >Aquí se describe la forma correcta de cargar juegos a la Gameboy Plus®
@@ -97,20 +97,20 @@ Antes de utilizar el Gameboy Plus® por primera vez, o si no lo has utilizado du
 >Se listan los contactos y canales de atención para dar soporte al cliente.
 
 ## Especificaciones Técnicas
-
+### 1. Descripción general
 Proyecto construido sobre una FPGA- Nexys 4ddr, utilizando la herramiente Litex/migen.
 
 Cuenta con :
 
-*una pantalla lcd con tft_22_ili9225.
+* una pantalla lcd con tft_22_ili9225.
 
-*ocho pulsadores normalmente abiertos.
+* ocho pulsadores normalmente abiertos.
 
-*driver_arduino para microsd_card (si asi lo requiere). 
+* driver_arduino para microsd_card (si asi lo requiere). 
 
 como se observa en la imagen:
 
-El proyecto se encuentra separado en dos carpetas, **final_1** y pruebas_periféricos; en el primero 
+El proyecto se encuentra separado en dos carpetas, **final_1** y **pruebas_periféricos**; en el primero 
 estará albergado la implementación final y completa del  proyecto. En **pruebas_periféricos** 
 se encontrara todas las carpetas con cada prueba en los diferentes periféricos; esto con el fin 
 de que pueda ver el recorrido que se hizo para armar el proyecto en su totalidad.
